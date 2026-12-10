@@ -1,5 +1,5 @@
 from app.process.import_.agent.main_graph import import_graph_app
-from app.process.import_.agent.state import create_defult_state,ImportGraphState
+from app.process.import_.agent.state import create_default_state,ImportGraphState
 from app.shared.runtime.logger import logger
 import json
 
@@ -12,7 +12,7 @@ import json
 
 # 动态测试【graph stream | invoke】 我们没有编写业务！看图的设计结构 适合：完成业务开发的测试
 # 创建一个对应的state task_id = 任务标识 local_file_path=解析文件地址
-state:ImportGraphState = create_defult_state(task_id="007",local_file_path="xxx.md")
+state:ImportGraphState = create_default_state(task_id="007", local_file_path="xxx.md")
 
 import_graph_app.invoke(input = state)
 logger.info(f"开始进行动态执行测试，测试参数:\n{json.dumps(state,indent=4,ensure_ascii=False)}")

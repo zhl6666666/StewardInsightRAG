@@ -48,7 +48,7 @@ graph_default_state: ImportGraphState = {
 }
 
 # 提供了两个快速创建对象的方法
-def create_defult_state(**kwargs)->ImportGraphState: # create_defult_state -> 指定赋值属性 -> state
+def create_default_state(**kwargs)->ImportGraphState: # create_defult_state -> 指定赋值属性 -> state
     """快速创建一个指定属性的state对象，并返回新的对象"""
     # **kwargs -> 动态 -> key=value传递参数 -> 要求key = 属性名 -> kwargs 字典
     new_state:ImportGraphState = copy.deepcopy(graph_default_state)
