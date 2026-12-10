@@ -63,5 +63,6 @@ import_builder.add_edge("node_md_img","node_document_split")
 import_builder.add_edge("node_document_split","node_item_name_recognition")
 import_builder.add_edge("node_item_name_recognition","node_bge_embedding")
 import_builder.add_edge("node_bge_embedding","node_import_milvus")
+import_builder.add_edge("node_import_milvus",END)
 
 import_graph_app = import_builder.compile()
